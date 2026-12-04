@@ -2,7 +2,7 @@
 set -eo pipefail
 
 # 먼저 같은 ROS_DOMAIN_ID에서 ros2 run turtlesim turtlesim_node를 실행합니다.
-# 실행: bash art/kyoungbin.sh
+# 실행: bash kyoungbin-turtleart/kyoungbin.sh
 # Day04 햄버거 turtlesim 결과 화면에서 추출한 색별 획을 재생합니다.
 if [[ -z ${ROS_DISTRO:-} && -r /opt/ros/jazzy/setup.bash ]]; then
   source /opt/ros/jazzy/setup.bash
