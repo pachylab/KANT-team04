@@ -1,3 +1,1 @@
-# KANT-team04
-
-conflict 일어나라 얍
+# KANT-team04 - 전경현 수정진행
